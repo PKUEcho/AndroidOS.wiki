@@ -110,6 +110,9 @@ Finally we build then Kernel. Again it may take some time.
 
     $ make CC="${CROSS_COMPILE}gcc -mno-android" bzImage -j8
 
+
+***
+
 Now, we get everything ready. We can run the emulator with our custom Kernel image now.
 
     $ cd ../AOSP_6.0.1/
