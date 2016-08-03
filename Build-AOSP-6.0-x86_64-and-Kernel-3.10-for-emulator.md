@@ -117,6 +117,6 @@ Now, we get everything ready. We can run the emulator with our custom Kernel ima
 
     $ cd ../AOSP_6.0.1/
 
-    $ emulator -kernel ../goldfish/arch/x86_64/boot/bzImage -show-kernel
+    $ emulator -kernel ../goldfish/arch/x86/boot/bzImage -show-kernel
 
 If everything goes right, your emulator should boot successfully. Go to Setting->About Phone to check the AOSP version and Kernel version.
