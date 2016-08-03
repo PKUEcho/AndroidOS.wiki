@@ -68,7 +68,10 @@ if the emulator is stuck as a black screen and the shell outputs “ping command
 
     $ mv bios.bin ./prebuilts/qemu-kernel/x86/pc-bios/
 
-Then run emulator again
+Then run emulator again.
+
+
+***
 
 Now we're done with AOSP now. However, Google manages Linux Kernel source separately from AOSP. In current AOSP tree, we only have a binary Kernel image. So next we will download and compile the Kernel code.
 
