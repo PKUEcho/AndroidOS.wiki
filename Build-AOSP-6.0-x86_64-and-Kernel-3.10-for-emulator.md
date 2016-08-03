@@ -64,7 +64,7 @@ Finally compile it. It may still fail due to some missing packages. Just google 
 
     $ emulator -verbose -show-kernel
 
-if the emulator is stuck as a black screen and the shell outputs “ping command... /ddms”, follow this [link](https://code.google.com/p/android/issues/detail?id=174557#c10) by two steps: download the modified [bios.bin](wget https://android.googlecode.com/issues/attachment?aid=1745570010000&name=bios.bin&token=ABZ6GAcFOKIL2bD_RNiBCQVZEV0SO_hLlA%3A1470218839181&id=174557&mod_ts_token=ABZ6GAeZS-_PZ8T06_uxgemze9JXJ4i6_w%3A1470218839181), and then replace the original one with this new one:
+if the emulator is stuck as a black screen and the shell outputs “ping command... /ddms”, follow this [link](https://code.google.com/p/android/issues/detail?id=174557#c10) by two steps: download the modified [bios.bin](https://android.googlecode.com/issues/attachment?aid=1745570010000&name=bios.bin&token=ABZ6GAcFOKIL2bD_RNiBCQVZEV0SO_hLlA%3A1470218839181&id=174557&mod_ts_token=ABZ6GAeZS-_PZ8T06_uxgemze9JXJ4i6_w%3A1470218839181), and then replace the original one with this new one:
 
     $ mv bios.bin ./prebuilts/qemu-kernel/x86/pc-bios/
 
