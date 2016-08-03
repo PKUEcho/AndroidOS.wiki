@@ -104,7 +104,7 @@ Make configure file.
 
     $ make ARCH=x86_64 x86_64_emu_defconfig
 
-Before we finally make it. we need to disable SELinux, otherwise it can not boot on my environment (Don't why). There're many ways to accomplish that, one of which is just commenting out one line: CONFIG_SECURITY_SELINUX=y from .config file.
+Before we finally make it, we need to disable SELinux, otherwise it can not boot on my environment (don't why). There're many ways to accomplish that, one of which is just commenting out one line: CONFIG_SECURITY_SELINUX=y from .config file.
 
 Finally we build then Kernel. Again it may take some time.
 
