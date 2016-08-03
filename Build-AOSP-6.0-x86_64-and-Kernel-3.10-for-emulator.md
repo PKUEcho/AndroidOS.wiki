@@ -95,7 +95,7 @@ Setup the environments first.
 
     $ export ARCH=x86_64
 
-    $ export CROSS_COMPILE=../AOSP/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9/bin/x86_64-linux-android-
+    $ export CROSS_COMPILE=../AOSP_6.0.1/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9/bin/x86_64-linux-android-
 
 Make configure file.
 
@@ -109,7 +109,7 @@ Finally we build then Kernel. Again it may take some time.
 
 Now, we get everything ready. We can run the emulator with our custom Kernel image now.
 
-    $ cd ../AOSP/
+    $ cd ../AOSP_6.0.1/
 
     $ emulator -kernel ../goldfish/arch/x86_64/boot/bzImage -show-kernel
 
